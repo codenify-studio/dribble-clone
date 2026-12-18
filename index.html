@@ -4,11 +4,13 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Dribble Clone</title>
+    <link rel="shortcut icon" href="https://dribbble.com/images/favicon.ico" type="image/x-icon" />
+    <link rel="shortcut icon" href="https://dribbble.com/images/favicon-64x64.png" sizes="64x64" type="image/png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+    <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" /> -->
     <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="./dist/style.css" />
     <style></style>
   </head>
   <body class="">
@@ -45,10 +47,10 @@
           id="mobile-menu"
           class="hidden absolute w-full h-[100dvh] top-0 left-0 flex-col items-start bg-white justify-start p-8 pt-[130px] text-[28px] gap-y-3.5 font-bold flex gap-8 md:text-[15px] font-semibold md:flex md:w-auto md:static md:h-auto md:flex-row md:bg-transparent md:pt-0 md:p-0"
         >
-          <a href="#">Explore</a>
-          <a href="#">Hire Talent</a>
-          <a href="#">Get Hired</a>
-          <a href="#">Community</a>
+          <a class="menu" href="#">Explore</a>
+          <a class="menu" href="#">Hire Talent</a>
+          <a class="menu" href="#">Get Hired</a>
+          <a class="menu" href="#">Community</a>
           <a href="#" class="primary-btn text-[17px] font-normal min-w-[240px] mt-5 ml-[-2px] md:hidden">Start Your Project Brief</a>
           <div class="pl-2 mt-auto flex items-center justify-self-end gap-3 text-[20px] font-medium text-slate-900 md:hidden">
             <li class="text-[16px]">Follow Us:</li>
@@ -78,7 +80,7 @@
       </nav>
     </header>
     <!-- Banner Section Start -->
-    <section class="w-full mx-auto py-8 md:py-10 lg:py-12 px-5 md:px-10 lg:px-[72px]">
+    <section id="banner" class="w-full mx-auto py-8 md:py-10 lg:py-12 px-5 md:px-10 lg:px-[72px]">
       <div class="global-container grid grid-cols-1 lg:grid-cols-2 gap-14">
         <div class="w-full flex flex-col gap-5 items-start justify-center">
           <h2 class="text-[36px] sm:text-5xl lg:text-[56px] leading-[1.1] font-bold max-w-[600px]">
@@ -642,7 +644,7 @@
     <footer class="w-full mx-auto py-8 md:py-10 lg:py-12 px-5 md:px-10 lg:px-[72px]">
       <div class="global-container border-t border-solid border-slate-300 pt-10">
         <div class="w-full flex flex-col lg:flex-row items-center justify-between gap-5">
-          <a href="/dist/">
+          <a href="/#banner">
             <svg class="w-[90px] h-auto" xmlns="http://www.w3.org/2000/svg" width="210" height="59" viewBox="0 0 210 59" fill="none">
               <title>Dribbble: the community for graphic design</title>
               <path
@@ -656,13 +658,13 @@
           <ul
             class="flex gap-x-6 md:gap-x-8 lg:gap-x-3 lg:grow lg:max-w-[700px] gap-y-3 text-[15px] font-medium flex flex-wrap items-center justify-center lg:justify-between text-slate-700"
           >
-            <a href="#">For Designers</a>
-            <a href="#">Hire Talent</a>
-            <a href="#">Inspiration</a>
-            <a href="#">Advertising</a>
-            <a href="#">Blog</a>
-            <a href="#">About</a>
-            <a href="#">Support</a>
+            <a class="menu" href="#">For Designers</a>
+            <a class="menu" href="#">Hire Talent</a>
+            <a class="menu" href="#">Inspiration</a>
+            <a class="menu" href="#">Advertising</a>
+            <a class="menu" href="#">Blog</a>
+            <a class="menu" href="#">About</a>
+            <a class="menu" href="#">Support</a>
           </ul>
           <div class="flex items-center justify-end gap-3 text-[22px] font-medium text-slate-900">
             <a href="#" class="transition-all duration-500 hover:rotate-360"><i class="ri-twitter-x-line"></i></a>
@@ -676,19 +678,19 @@
         <div class="w-full flex flex-col md:flex-row items-center justify-between gap-3 md:gap-5">
           <ul class="flex gap-x-5 gap-y-3 text-[14px] text-slate-600 flex flex-wrap items-center justify-center md:justify-start text-slate-700">
             <li>© 2026 Dribbble</li>
-            <a href="#">Terms</a>
-            <a href="#">Privacy</a>
-            <a href="#">Cookies</a>
+            <a class="menu" href="#">Terms</a>
+            <a class="menu" href="#">Privacy</a>
+            <a class="menu" href="#">Cookies</a>
           </ul>
           <ul class="flex gap-x-5 gap-y-3 text-[14px] text-slate-600 flex flex-wrap items-center justify-center md:justify-end text-slate-700">
-            <a href="#">Jobs</a>
-            <a href="#">Tags</a>
-            <a href="#">Places</a>
-            <a href="#">Resources</a>
+            <a class="menu" href="#">Jobs</a>
+            <a class="menu" href="#">Tags</a>
+            <a class="menu" href="#">Places</a>
+            <a class="menu" href="#">Resources</a>
           </ul>
         </div>
       </div>
     </footer>
-    <script src="./script.js"></script>
+    <script src="./dist/script.js"></script>
   </body>
 </html>

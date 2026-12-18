@@ -23,6 +23,7 @@
     text-wrap: pretty;
   }
   html {
+    scroll-behavior: smooth !important;
     scrollbar-width: thin;
     scrollbar-color: #999 transparent;
   }
@@ -38,6 +39,10 @@
 
   html::-webkit-scrollbar-track {
     background: transparent;
+  }
+  img:hover {
+    filter: grayscale(100%);
+    cursor: pointer;
   }
 }
 @layer components {
@@ -115,5 +120,18 @@
   }
   .portfolio-stats * {
     @apply gap-1.5;
+  }
+}
+
+@layer components {
+  .menu {
+    @apply relative pb-0.5;
+  }
+  .menu::before {
+    content: "";
+    @apply w-0 h-[1px] bg-slate-800 absolute right-0 bottom-0 transition-all duration-500;
+  }
+  .menu:hover::before {
+    @apply w-full left-0;
   }
 }
